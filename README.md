@@ -105,13 +105,3 @@ npm start
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 👥 Team
-
-- [Team Member 1]
-- [Team Member 2]
-- [Team Member 3]
-
-## 🙏 Acknowledgments
-
-- Thanks to all contributors who have helped shape this project
-- Special thanks to our mentors and advisors 
